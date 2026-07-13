@@ -1,0 +1,47 @@
+{
+ "confounded": {
+  "title": "Confounded 2x2 (PHYS 101 in T1 only, PHYS 102 in T2 only)",
+  "designRank": "2 / 3 columns",
+  "aliasedColumns": [
+   "course[PHYS 102]",
+   "term[T2]"
+  ],
+  "components": 2,
+  "identified": false,
+  "forcedContrastWidth": 1.162,
+  "medianIdentifiedWidth": 0.1045,
+  "widthRatio": 11.12,
+  "message": "insufficient overlap to separate difficulty from cohort"
+ },
+ "real": {
+  "title": "Real UIUC fit \u2014 adjusted GPAs withheld",
+  "slice": "37,851 course-term rows, 3,267 courses, 54 terms (non-COVID)",
+  "identified": true,
+  "anchors": [
+   {
+    "course": "CHEM 232",
+    "label": "organic chemistry",
+    "difficulty": 0.786,
+    "lo90": 0.758,
+    "hi90": 0.814,
+    "rank": 24,
+    "of": 3267,
+    "pAboveDeptMedian": 1.0,
+    "verdict": "PASS"
+   },
+   {
+    "course": "MATH 447",
+    "label": "real analysis",
+    "difficulty": 0.267,
+    "lo90": 0.142,
+    "hi90": 0.391,
+    "rank": 591,
+    "of": 3267,
+    "deptMedian": 0.393,
+    "pAboveDeptMedian": 0.039,
+    "verdict": "FAIL (below dept median)"
+   }
+  ],
+  "consequence": "One anchor failed, so the real fit is presumed mis-specified for ranking hardness (selection effects). Per the project's rule, NO adjusted GPAs are shipped from the real fit \u2014 difficulty diagnostics only. The failing anchor was recorded, not suppressed."
+ }
+}

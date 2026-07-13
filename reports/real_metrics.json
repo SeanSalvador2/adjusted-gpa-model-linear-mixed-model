@@ -1,0 +1,77 @@
+{
+ "bayes": {
+  "anchors": {
+   "CHEM 232": {
+    "campus_rank": 24,
+    "dept": "CHEM",
+    "dept_median_difficulty": 0.18924150582446775,
+    "difficulty": 0.7864753692402866,
+    "hi90": 0.8140593417911495,
+    "lo90": 0.7579911919042154,
+    "n_courses": 3267,
+    "p_above_dept_median": 1.0,
+    "top25_cutoff": 817
+   },
+   "MATH 447": {
+    "campus_rank": 591,
+    "dept": "MATH",
+    "dept_median_difficulty": 0.39313524899805746,
+    "difficulty": 0.2665342478961279,
+    "hi90": 0.3912395272830963,
+    "lo90": 0.14242473697358105,
+    "n_courses": 3267,
+    "p_above_dept_median": 0.039,
+    "top25_cutoff": 817
+   }
+  },
+  "divergences": 0,
+  "ess_min": 135.42780276339175,
+  "rhat_max": 1.0280196055810218,
+  "sampler": {
+   "chains": 4,
+   "cores": 2,
+   "draws": 500,
+   "target_accept": 0.9,
+   "tune": 1000
+  },
+  "sigma": 2.129923127612451
+ },
+ "mixed": {
+  "anchors": {
+   "CHEM 232": {
+    "campus_rank": 24,
+    "dept": "CHEM",
+    "dept_median_difficulty": 0.18966480956786874,
+    "difficulty": 0.7864211554983509,
+    "hi90": 0.8525137547767968,
+    "lo90": 0.7170929575857179,
+    "n_courses": 3267,
+    "p_above_dept_median": 1.0,
+    "top25_cutoff": 817
+   },
+   "MATH 447": {
+    "campus_rank": 591,
+    "dept": "MATH",
+    "dept_median_difficulty": 0.39368942340968266,
+    "difficulty": 0.2665226268737293,
+    "hi90": 0.39915709232114055,
+    "lo90": 0.12980376688629586,
+    "n_courses": 3267,
+    "p_above_dept_median": 0.042,
+    "top25_cutoff": 817
+   }
+  },
+  "sigma": 2.1298849316796757,
+  "tau_course": 0.21570334874342317
+ },
+ "slice": {
+  "covid_terms_included": false,
+  "design_cols": 3320,
+  "design_rank": 3320,
+  "identified": true,
+  "min_course_grades": 100,
+  "n_courses": 3267,
+  "n_terms": 54,
+  "rows_course_term": 37851
+ }
+}

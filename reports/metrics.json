@@ -1,0 +1,84 @@
+{
+ "O1_mixed": {
+  "ci90_coverage": 0.9333333333333333,
+  "course_spearman": 0.9946607341490545,
+  "sigma_hat": 0.6105910286800288,
+  "sigma_rel_err": 0.01765171446671469,
+  "sigma_true": 0.6,
+  "tau_course_hat": 0.29240432215788487,
+  "term_spearman": 1.0
+ },
+ "O2_bayes": {
+  "agreement_spearman_vs_mixed": 1.0,
+  "ci90_coverage": 0.9333333333333333,
+  "course_spearman": 0.9946607341490545,
+  "divergences": 0,
+  "ess_min": 1080.2871961187182,
+  "rhat_max": 1.0065004378600386,
+  "sigma_hat": 0.6151465361847424,
+  "sigma_rel_err": 0.025244226974570627,
+  "sigma_true": 0.6,
+  "term_spearman": 1.0
+ },
+ "O3": {
+  "aliased_columns": [
+   "course[PHYS 102]",
+   "term[T2]"
+  ],
+  "confounded_ncols": 3,
+  "confounded_rank": 2,
+  "connected_contrast_width90_median": 0.10447277133534844,
+  "forced_contrast_width90": 1.161746053996843,
+  "n_components": 2,
+  "width_ratio": 11.120084584218983
+ },
+ "O4": {
+  "example_portfolio": {
+   "adjusted": 3.0578884016424173,
+   "courses": [
+    [
+     "CHEM 101",
+     3.0
+    ],
+    [
+     "MATH 105",
+     3.7
+    ]
+   ],
+   "hi90": 3.1293184689088465,
+   "lo90": 2.9876176104643606,
+   "raw": 3.35
+  },
+  "location_shift_contrast_change": 5.551115123125783e-17,
+  "portfolio_diff_change_under_shift": 0.0
+ },
+ "O6a": {
+  "CHEM 232": {
+   "n_courses": 32,
+   "p_above_dept_median": 1.0,
+   "rank_bayes": 1,
+   "rank_mixed": 1,
+   "true_difficulty": 1.0357109999999998
+  },
+  "MATH 447": {
+   "n_courses": 32,
+   "p_above_dept_median": 1.0,
+   "rank_bayes": 2,
+   "rank_mixed": 2,
+   "true_difficulty": 0.8544400000000001
+  }
+ },
+ "step1_ols": {
+  "ci90_coverage": 0.9333333333333333,
+  "course_spearman": 0.9946607341490545,
+  "sigma_hat": 0.6105875038810691,
+  "sigma_rel_err": 0.017645839801781842,
+  "sigma_true": 0.6,
+  "term_spearman": 1.0
+ },
+ "timings_s": {
+  "bayes_connected": 68.90339538499938,
+  "mixed_connected": 0.11128189100054442,
+  "ols_connected": 0.040467668000928825
+ }
+}

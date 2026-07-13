@@ -1,0 +1,276 @@
+{
+ "world": "Synthetic connected world (30 courses)",
+ "n": 30,
+ "rows": [
+  {
+   "course": "CHEM 104",
+   "dept": "CHEM",
+   "difficulty": 0.58323,
+   "lo90": 0.45764,
+   "hi90": 0.70479,
+   "enrollShare": 0.0551213,
+   "rank": 1
+  },
+  {
+   "course": "ECON 107",
+   "dept": "ECON",
+   "difficulty": 0.44342,
+   "lo90": 0.31179,
+   "hi90": 0.56925,
+   "enrollShare": 0.03673403,
+   "rank": 2
+  },
+  {
+   "course": "CHEM 105",
+   "dept": "CHEM",
+   "difficulty": 0.3811,
+   "lo90": 0.24928,
+   "hi90": 0.51312,
+   "enrollShare": 0.01749625,
+   "rank": 3
+  },
+  {
+   "course": "MATH 101",
+   "dept": "MATH",
+   "difficulty": 0.37853,
+   "lo90": 0.24552,
+   "hi90": 0.50348,
+   "enrollShare": 0.02263983,
+   "rank": 4
+  },
+  {
+   "course": "ECON 104",
+   "dept": "ECON",
+   "difficulty": 0.35707,
+   "lo90": 0.22696,
+   "hi90": 0.48545,
+   "enrollShare": 0.03762505,
+   "rank": 5
+  },
+  {
+   "course": "MATH 106",
+   "dept": "MATH",
+   "difficulty": 0.3391,
+   "lo90": 0.21215,
+   "hi90": 0.46028,
+   "enrollShare": 0.05123324,
+   "rank": 6
+  },
+  {
+   "course": "ECON 102",
+   "dept": "ECON",
+   "difficulty": 0.31165,
+   "lo90": 0.18239,
+   "hi90": 0.43504,
+   "enrollShare": 0.03969058,
+   "rank": 7
+  },
+  {
+   "course": "CHEM 106",
+   "dept": "CHEM",
+   "difficulty": 0.2232,
+   "lo90": 0.09386,
+   "hi90": 0.35064,
+   "enrollShare": 0.02668989,
+   "rank": 8
+  },
+  {
+   "course": "CHEM 103",
+   "dept": "CHEM",
+   "difficulty": 0.17547,
+   "lo90": 0.04537,
+   "hi90": 0.29933,
+   "enrollShare": 0.03288648,
+   "rank": 9
+  },
+  {
+   "course": "MATH 108",
+   "dept": "MATH",
+   "difficulty": 0.16879,
+   "lo90": 0.03874,
+   "hi90": 0.29315,
+   "enrollShare": 0.03515451,
+   "rank": 10
+  },
+  {
+   "course": "MATH 107",
+   "dept": "MATH",
+   "difficulty": 0.15077,
+   "lo90": 0.01597,
+   "hi90": 0.27616,
+   "enrollShare": 0.01749625,
+   "rank": 11
+  },
+  {
+   "course": "CHEM 102",
+   "dept": "CHEM",
+   "difficulty": 0.11838,
+   "lo90": -0.0084,
+   "hi90": 0.24475,
+   "enrollShare": 0.03928557,
+   "rank": 12
+  },
+  {
+   "course": "CHEM 109",
+   "dept": "CHEM",
+   "difficulty": 0.06234,
+   "lo90": -0.06946,
+   "hi90": 0.18589,
+   "enrollShare": 0.04102709,
+   "rank": 13
+  },
+  {
+   "course": "MATH 109",
+   "dept": "MATH",
+   "difficulty": 0.00871,
+   "lo90": -0.12015,
+   "hi90": 0.13718,
+   "enrollShare": 0.0274189,
+   "rank": 14
+  },
+  {
+   "course": "ECON 108",
+   "dept": "ECON",
+   "difficulty": 0.00159,
+   "lo90": -0.1275,
+   "hi90": 0.12855,
+   "enrollShare": 0.03770605,
+   "rank": 15
+  },
+  {
+   "course": "CHEM 110",
+   "dept": "CHEM",
+   "difficulty": -0.0111,
+   "lo90": -0.14105,
+   "hi90": 0.11218,
+   "enrollShare": 0.0410676,
+   "rank": 16
+  },
+  {
+   "course": "CHEM 101",
+   "dept": "CHEM",
+   "difficulty": -0.0284,
+   "lo90": -0.15604,
+   "hi90": 0.09344,
+   "enrollShare": 0.04236361,
+   "rank": 17
+  },
+  {
+   "course": "ECON 106",
+   "dept": "ECON",
+   "difficulty": -0.16474,
+   "lo90": -0.29344,
+   "hi90": -0.038,
+   "enrollShare": 0.03300798,
+   "rank": 18
+  },
+  {
+   "course": "ECON 101",
+   "dept": "ECON",
+   "difficulty": -0.18612,
+   "lo90": -0.31634,
+   "hi90": -0.05873,
+   "enrollShare": 0.03649103,
+   "rank": 19
+  },
+  {
+   "course": "MATH 104",
+   "dept": "MATH",
+   "difficulty": -0.20132,
+   "lo90": -0.32658,
+   "hi90": -0.07576,
+   "enrollShare": 0.04576566,
+   "rank": 20
+  },
+  {
+   "course": "CHEM 108",
+   "dept": "CHEM",
+   "difficulty": -0.21787,
+   "lo90": -0.35261,
+   "hi90": -0.08682,
+   "enrollShare": 0.01595723,
+   "rank": 21
+  },
+  {
+   "course": "MATH 103",
+   "dept": "MATH",
+   "difficulty": -0.24499,
+   "lo90": -0.37611,
+   "hi90": -0.12244,
+   "enrollShare": 0.02515086,
+   "rank": 22
+  },
+  {
+   "course": "MATH 102",
+   "dept": "MATH",
+   "difficulty": -0.24916,
+   "lo90": -0.38231,
+   "hi90": -0.1199,
+   "enrollShare": 0.02393585,
+   "rank": 23
+  },
+  {
+   "course": "CHEM 107",
+   "dept": "CHEM",
+   "difficulty": -0.25734,
+   "lo90": -0.39164,
+   "hi90": -0.12888,
+   "enrollShare": 0.01838727,
+   "rank": 24
+  },
+  {
+   "course": "MATH 110",
+   "dept": "MATH",
+   "difficulty": -0.27638,
+   "lo90": -0.40444,
+   "hi90": -0.15059,
+   "enrollShare": 0.03596452,
+   "rank": 25
+  },
+  {
+   "course": "ECON 103",
+   "dept": "ECON",
+   "difficulty": -0.29369,
+   "lo90": -0.42264,
+   "hi90": -0.16756,
+   "enrollShare": 0.04390264,
+   "rank": 26
+  },
+  {
+   "course": "ECON 105",
+   "dept": "ECON",
+   "difficulty": -0.32625,
+   "lo90": -0.45618,
+   "hi90": -0.19427,
+   "enrollShare": 0.02442185,
+   "rank": 27
+  },
+  {
+   "course": "ECON 109",
+   "dept": "ECON",
+   "difficulty": -0.36474,
+   "lo90": -0.49102,
+   "hi90": -0.23912,
+   "enrollShare": 0.0482767,
+   "rank": 28
+  },
+  {
+   "course": "ECON 110",
+   "dept": "ECON",
+   "difficulty": -0.36836,
+   "lo90": -0.49966,
+   "hi90": -0.23471,
+   "enrollShare": 0.01948078,
+   "rank": 29
+  },
+  {
+   "course": "MATH 105",
+   "dept": "MATH",
+   "difficulty": -0.51288,
+   "lo90": -0.64398,
+   "hi90": -0.38934,
+   "enrollShare": 0.0276214,
+   "rank": 30
+  }
+ ]
+}
